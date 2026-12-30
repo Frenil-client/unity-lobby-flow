@@ -34,7 +34,7 @@
 |---|---|
 | Unity | 6000.3.9f1, URP |
 | 직렬화 | Force Text, Visible Meta Files |
-| UI | `com.frenil.uisystem` v0.3.1 (git URL, `Packages/manifest.json`), 글자는 TextMeshPro(`com.unity.ugui` 2.0) |
+| UI | `com.frenil.uisystem` v0.3.2 (git URL, `Packages/manifest.json`), 글자는 TextMeshPro(`com.unity.ugui` 2.0) |
 | 리소스 | Addressables 2.8.1 (`com.unity.addressables`) |
 | 배포 도구 | `com.frenil.addressables-delivery`(이 저장소 `Packages/` 의 임베디드 패키지, 5.8) |
 | 원격 저장소 | Unity Cloud Content Delivery(CCD). Unity Cloud 프로젝트 연결 필요 |
